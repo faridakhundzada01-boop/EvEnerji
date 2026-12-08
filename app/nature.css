@@ -1,0 +1,57 @@
+body{background:radial-gradient(ellipse at 0% 12%,#eaf1e0 0,transparent 32rem),radial-gradient(ellipse at 100% 42%,#edf2e3 0,transparent 31rem),linear-gradient(180deg,#fafbf6,#f6f8f0)}
+.replay-hero{position:relative;overflow:hidden;grid-template-columns:minmax(0,1fr) minmax(245px,.53fr);align-items:center;background:linear-gradient(130deg,#f3f8ec,#e4efdc);padding:clamp(18px,3vw,36px)}
+.demo-hero-copy{position:relative;min-width:0}
+.replay-hero h1{max-width:15ch}
+.replay-hero .replay-source{max-width:405px;margin-top:20px}
+.demo-landscape,.water-landscape,.setup-landscape{display:block;width:100%;height:100%;object-fit:cover;border-radius:12px}
+.demo-landscape{min-height:210px;max-height:295px;object-position:67% center}
+.water-landscape{height:175px;margin-top:20px;object-position:center 57%}
+.setup-landscape{height:clamp(140px,20vw,280px);margin:20px 0;object-position:66% 53%}
+.demo-workspace{display:grid;grid-template-columns:182px minmax(0,1fr);gap:22px;margin-top:16px}
+.demo-sidebar{top:90px;max-height:calc(100dvh - 105px)}
+.demo-workspace-content{min-width:0}
+.demo-rollup{margin-top:16px}
+.demo-score-row{display:grid;align-items:center;grid-template-columns:100px 1fr auto;gap:9px;padding:11px 0;border-top:1px solid var(--line);font-size:.9rem}
+.demo-score-row progress{width:100%;height:8px;accent-color:#2e7450}
+.demo-alarm-settings{margin-top:0}
+.demo-alarm-settings select{min-height:40px;border:1px solid var(--line);border-radius:7px;padding:5px;background:#fff}
+.alarm-threshold-heading{margin:12px 0 8px}
+.alarm-threshold-heading>strong{color:#9e392c}
+.phone-alarm{position:fixed;z-index:14;top:91px;right:clamp(10px,3vw,34px);width:min(357px,calc(100% - 20px));padding:13px 15px;background:#fcfff8;border:1px solid #bad2ba;border-radius:18px;box-shadow:0 10px 34px #16382542;color:var(--ink)}
+.phone-call{background:#183d31;border-color:#386555;color:#fff}
+.phone-top,.phone-body{display:flex;align-items:center;gap:8px}
+.phone-top{justify-content:space-between;font-size:.76rem;font-weight:720}
+.phone-top span{display:flex;align-items:center;gap:4px}
+.phone-top button{display:grid;place-items:center;min-width:36px;min-height:36px;border-radius:7px}
+.phone-top button:hover{background:#78977b37}
+.phone-body{margin:4px 0 7px}
+.phone-body>svg{flex:none;color:#2c754e}
+.phone-call .phone-body>svg{color:#a8ddb5}
+.phone-body p,.phone-reading{font-size:.88rem}
+.phone-reading small{display:block;margin-bottom:7px;opacity:.86}
+.phone-alarm .button{min-height:35px}
+.phone-call .button.primary{background:#dcf1df;color:#174331}
+@media(max-width:760px){.demo-workspace{display:block}.demo-sidebar{top:65px;max-height:none}.demo-landscape{height:180px;min-height:0}.setup-landscape{height:144px}.phone-alarm{top:74px}}
+@media(max-width:650px){.replay-hero{grid-template-columns:1fr}.demo-landscape{height:148px}.demo-score-row{grid-template-columns:74px 1fr auto}.demo-workspace .dash-side{margin-bottom:12px}}
+@media(max-height:560px){.phone-alarm{top:10px}}
+
+
+.demo-quick-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+.optional-playback{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:16px;margin-top:13px}
+.optional-playback-status{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.optional-playback-status strong{font-variant-numeric:tabular-nums}
+.optional-playback-status small{color:var(--body)}
+.optional-playback-actions{display:flex;flex-wrap:wrap;gap:6px}
+.optional-playback-actions .optional-delete{color:#8c3226;border-color:#e6cac4}
+.optional-playback-actions .optional-delete:hover{background:#f9ebe8}
+.optional-playback-fields{grid-column:1/-1}
+.optional-playback-fields>*{flex:1}
+.optional-playback-fields>div{display:flex;flex-direction:column;gap:5px;font-size:.86rem}
+.optional-playback-fields>div p{padding:8px 9px;min-height:42px;border:1px solid #d7e2d7;border-radius:8px;color:var(--body)}
+.optional-playback input[type=range]{width:100%;accent-color:#2d7050;min-width:0}
+.optional-playback .replay-progress span{flex:0 0 5.5ch;text-align:right}
+.optional-restore{margin:10px 0 2px}
+@media(max-width:650px){.optional-playback{grid-template-columns:minmax(0,1fr);gap:9px;padding:12px}.optional-playback-actions .button{padding-inline:7px;gap:4px}.optional-playback-actions .button svg{width:14px}}
+
+.standalone-playback{max-width:960px;padding-block:8px 50px;min-height:calc(100vh - 77px)}
+body:has(.standalone-playback) .evo-dock{display:none}

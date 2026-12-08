@@ -1,0 +1,41 @@
+.dash-side{position:sticky;top:90px;align-self:start;max-height:calc(100dvh - 105px);overflow-y:auto;scrollbar-width:thin;background:var(--canvas);z-index:3}
+.dash-nav button:hover:not(.active){background:#f0f4ed;color:#22593d}
+.dash-nav button:focus-visible,.dash-nav .demo-nav-link:focus-visible{outline-offset:-3px}
+.dash-nav .demo-nav-link{color:#526557}
+.alarm-section{margin:23px 0 14px;scroll-margin-top:90px}
+.alarm-heading{display:flex;gap:12px;align-items:flex-start;margin-bottom:13px}
+.alarm-heading h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:4px}
+.alarm-heading p{margin:3px 0}
+.alarm-emblem{display:grid;place-items:center;width:44px;height:44px;background:#f4e7d9;color:#8e4d24;border-radius:11px;flex:none}
+.alarm-simulated{font-size:.79rem;color:#5c614c;font-weight:680}
+.alarm-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.alarm-stat{padding:12px 13px;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px 9px}
+.alarm-stat svg{color:#48775b}
+.alarm-stat span{font-size:.85rem;color:var(--body)}
+.alarm-stat strong{grid-column:2;font-size:1.65rem;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.05em}
+.alarm-controls{display:flex;flex-wrap:wrap;gap:7px 23px;padding:12px 14px;margin-bottom:12px}
+.alarm-controls label{display:inline-flex;gap:7px;align-items:center;min-height:36px;font-size:.88rem;font-weight:650;cursor:pointer}
+.alarm-controls input{accent-color:#286044;width:17px;height:17px;flex:none}
+.alarm-controls p{flex-basis:100%;color:#4a6252;font-size:.88rem}
+.alarm-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.alarm-chart-card{padding:15px 12px 10px;min-width:0}
+.alarm-chart-card figcaption{font-weight:760;margin-bottom:6px}
+.alarm-legend{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:.76rem;margin:4px 0 6px}
+.alarm-legend span,.alarm-entry-title span{display:inline-flex;align-items:center;border-radius:30px;padding:2px 8px;font-weight:650;line-height:1.45}
+.alarm-high{background:#f8e9e6;color:#8c3226}
+.alarm-warn{background:#f8eedf;color:#825015}
+.alarm-temp,.alarm-reviewed{background:#e7f0e9;color:#286044}
+.alarm-chart{height:185px;min-width:0}
+.alarm-log{margin-top:12px;padding:15px 16px;min-width:0}
+.alarm-log h3{font-size:1.22rem}
+.alarm-log label{font-weight:650;font-size:.83rem}
+.alarm-log select{min-height:39px;padding:5px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}
+.alarm-log ul{padding:0;list-style:none}
+.alarm-entry{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px;padding:12px 0;border-top:1px solid var(--line)}
+.alarm-entry-title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 7px}
+.alarm-entry-title span{font-size:.74rem}
+.alarm-entry small,.alarm-entry p{color:var(--body);font-size:.83rem}
+.alarm-entry-actions{display:flex;flex-wrap:wrap;gap:5px}
+.alarm-entry-actions .button{font-size:.78rem;min-height:38px}
+@media(max-width:760px){.dash-side{top:65px;max-height:none;overflow:visible;min-width:0;padding:0 0 4px}.dash-nav{flex-wrap:nowrap;overflow-x:auto;padding:2px 1px;scrollbar-width:thin}.dash-nav button,.dash-nav .demo-nav-link{flex:none;white-space:nowrap}.alarm-entry{grid-template-columns:minmax(0,1fr)}.alarm-stat{padding:9px 8px;gap:4px 5px}.alarm-stat span{font-size:.74rem}.alarm-stat strong{font-size:1.25rem}.alarm-overview{gap:5px}.alarm-charts{grid-template-columns:1fr}.alarm-log{padding:11px}}
+
